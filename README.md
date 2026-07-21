@@ -1,6 +1,6 @@
 # Echo-eye
 
-Official PyTorch implementation for **Echo-eye**, developed for the study **"From gaze-derived cognitive priors to generative translation of tacit expertise for breast ultrasound AI"**.
+Official PyTorch implementation for **Echo-eye**, developed for the study **"Generative translation of gaze-derived tacit expertise for breast ultrasound AI"**.
 
 Echo-eye is part of a cognition-to-diagnosis framework for breast ultrasound AI. The framework first uses eye-tracking recordings from senior and junior radiologists to model experience-dependent visual search strategies, then converts these strategies into image-conditioned gaze-derived cognitive priors through **AI-Gaze**. Echo-eye subsequently internalizes the generated senior- and junior-derived priors into an image-based diagnostic model through multi-teacher, multi-stage distillation, enabling breast ultrasound diagnosis without gaze input during deployment.
 
